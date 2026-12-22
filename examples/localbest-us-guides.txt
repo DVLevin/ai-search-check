@@ -1,0 +1,30 @@
+AI search check: https://localbest.us/
+2026-12-22, ai-search-check 1.0.0
+
+Read 2 of 2 listed pages under /guides/ with 4 requests. The sitemap lists 178.
+
+WHAT ROBOTS.TXT SAYS
+  OAI-SearchBot     allowed             ChatGPT search results
+  Claude-SearchBot  allowed             Claude search results
+  PerplexityBot     allowed             Perplexity search results
+  Googlebot         allowed             Google Search
+  Bingbot           allowed             Bing search
+  GPTBot            allowed             OpenAI model training
+  ClaudeBot         allowed             Anthropic model training
+  Google-Extended   allowed             a Google control token, not a separate crawler
+
+PROBLEMS
+  None found in what was read.
+
+WORTH A LOOK
+  None found in what was read.
+
+NOTES
+  [sitemap] 5 of 178 entries have no last-modified date.
+  [pages] 1 page: title over 60 characters, which search results may cut short.
+      (page address removed from this copy)
+
+Highest wording overlap between two pages: 5%
+
+This shows whether crawlers may read these pages. It cannot show whether
+they came, whether a page is indexed, or whether an AI answer will cite it.
